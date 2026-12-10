@@ -76,6 +76,7 @@ vendor/*
 **/.vscode/
 **/.idea/
 **/*.code-workspace
+.vscode
 
 # ========================
 # Misc system/editor files
@@ -120,3 +121,5 @@ vendor/glad/*.vcxproj.filters
 compile_commands.json
 
 *.sh
+!utils/generate_linux.sh
+imgui.ini
