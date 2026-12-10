@@ -1,5 +1,5 @@
 [submodule "vendor/dou_engine"]
 	path = vendor/dou_engine
 	url = https://github.com/bliddev/dou_engine
-	branch = premake
-	update = merge
+	branch = dev
+	update = checkout

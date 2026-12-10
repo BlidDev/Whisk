@@ -121,4 +121,5 @@ vendor/glad/*.vcxproj.filters
 compile_commands.json
 
 *.sh
+!utils/generate_linux.sh
 imgui.ini
